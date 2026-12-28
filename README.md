@@ -89,7 +89,7 @@
 * Generated migration risk scores and remediation recommendations using GPT-4o, Llama-3, and Mistral
 * Implemented a multi-provider AI architecture for scalable code analysis
 
-**Tech Stack:** Python, React, Node.js, MongoDB, OpenAI API, Groq, Mistral AI
+**Tech Stack:** Python, React,FastAPI, MongoDB, OpenAI API, Groq, Mistral AI
 
 ---
 
